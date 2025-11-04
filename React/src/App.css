@@ -1,0 +1,444 @@
+@import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300..700&display=swap');
+
+body {
+    font-family: "Space Grotesk", sans-serif;
+}
+
+.back-color {
+    background-color: #03624c;
+}
+
+.nav-color,
+.dashboard {
+    background: linear-gradient(to right, #03624c, #85d5c8, #03624c);
+}
+
+.text-color {
+    color: #47ddc4;
+}
+
+.nav-link:hover {
+    background-color: #85d5c8c0;
+}
+
+.fs-7 {
+    font-size: 8rem;
+    line-height: 0.8;
+}
+
+.fs-8 {
+    font-size: 4.5rem;
+}
+
+.bghero {
+    background-image: linear-gradient(to right, rgba(3, 98, 76, 0.7), rgba(252, 191, 73, 0.3)), url(./assets/images/bghero.avif);
+    background-size: cover;
+    height: 90vh;
+}
+
+.learn {
+    height: 20vh;
+    width: 20vh;
+    animation: hero-learn 1s ease-out 0s infinite alternate;
+}
+
+@keyframes hero-learn {
+
+    from {}
+
+    to {
+        transform: translateY(-100px);
+    }
+
+}
+
+.bgadmin {
+    background-image: url(./assets/images/bgadmin.jpg);
+    background-size: cover;
+    height: 90.5vh;
+}
+
+.services {
+    background-color: #556771;
+}
+
+.services-text {
+    color: #e9ffae;
+}
+
+.rounded-right-top {
+    border-top-right-radius: 1rem;
+}
+
+.benefit1 {
+    clip-path: polygon(100% 0%, 75% 50%, 100% 100%, 25% 100%, 0% 50%, 25% 0%);
+    background-color: #CFFFB3;
+    animation: benefit1Animation 1s ease-in-out 0ms infinite alternate;
+}
+
+@keyframes benefit1Animation {
+    from {
+        /* transform: translateX(-60px); */
+    }
+
+    to {
+        transform: translateX(-60px);
+    }
+
+}
+
+.benefit2 {
+    clip-path: polygon(0% 15%, 15% 15%, 15% 0%, 85% 0%, 85% 15%, 100% 15%, 100% 85%, 85% 85%, 85% 100%, 15% 100%, 15% 85%, 0% 85%);
+    background-color: #4C9F70;
+    /* animation: benefit2Animation 1s ease-in-out 0s infinite alternate; */
+}
+
+@keyframes benefit2Animation {
+    from {}
+
+    to {
+        transform: scaleX(1.1);
+    }
+
+}
+
+.benefit3 {
+    clip-path: polygon(75% 0%, 100% 50%, 75% 100%, 0% 100%, 25% 50%, 0% 0%);
+    background-color: #CFFFB3;
+    animation: benefit3Animation 1s ease-in-out 1s infinite alternate;
+}
+
+@keyframes benefit3Animation {
+    from {}
+
+    to {
+        transform: translateX(60px);
+    }
+}
+
+.justify-text {
+    text-align: justify;
+}
+
+.contact {
+    background-color: #f3f2eb;
+}
+
+.studentlogin {
+    background-color: #e6840d8b;
+}
+
+.button {
+    background-color: #03624c;
+}
+
+.button:hover {
+    opacity: 0.8;
+}
+
+.studentreg {
+    background: linear-gradient(120deg, #a8edea, #fed6e3);
+}
+
+.form-group input,
+.form-group select {
+    width: 90%;
+    margin-top: 2vh;
+    height: 5vh;
+    border-radius: 10px;
+}
+
+.dashboard {
+    height: 97vh;
+}
+
+.dashboard-header {
+    height: 20%;
+}
+
+.dashboard-menu {
+    overflow: auto;
+    height: 80%;
+    scrollbar-width: none;
+}
+
+.dashboard-menu ul li:hover {
+    background-color: #6972ff;
+    border-radius: 10px;
+}
+
+.accountoption li a:hover {
+    background-color: #4C9F70;
+    color: white;
+}
+
+.dashboard-right {
+    background: linear-gradient(120deg, #a8edea, #d6fedb);
+    position: relative;
+    right: 50px;
+    overflow: auto;
+    height: 97vh;
+    overflow-y: scroll;
+    scrollbar-width: none;
+    scroll-behavior: smooth;
+}
+
+.text-dashboard {
+    color: #6972ff;
+}
+
+/* Dont Change below */
+
+.outer {
+    height: 50vh;
+    width: 100vw;
+}
+
+.outer form {
+    width: 99%;
+    background-color: #f8f6f0;
+}
+
+.inputBox {
+    width: 100%;
+    border: 1px solid #03624c;
+    border-radius: 10px;
+}
+
+.inputBox label {
+    top: 0;
+    left: 0;
+    font-weight: bold;
+    transition: 0.5s;
+    transform: translateY(50%);
+    background-color: #f8f6f0;
+}
+
+.inputBox:focus-within label {
+    top: -25px;
+}
+
+
+.inputBox textarea:not(:placeholder-shown)~label,
+.inputBox input:not(:placeholder-shown)~label {
+    top: -25px;
+}
+
+.inputBox input:-webkit-autofill {
+    box-shadow: 0 0 0px 1000px #f8f6f0 inset !important;
+    -webkit-box-shadow: 0 0 0px 1000px #f8f6f0 inset !important;
+    -webkit-text-fill-color: #000 !important;
+    transition: background-color 5000s ease-in-out 0s;
+    border-radius: 20px;
+    -webkit-border-radius: 20px;
+}
+
+
+.inputBox input,
+textarea {
+    background: transparent;
+    /* background-color: #fff; */
+    outline: none;
+    transition: 0.5s;
+    z-index: 10;
+}
+
+.outer form input[type="submit"] {
+    width: 12vw;
+}
+
+.outer form select {
+    background-color: #f8f6f0;
+}
+
+/* Dont Change above */
+
+.profile .card {
+    background: transparent;
+}
+
+.admin-data .card {
+    box-shadow: rgb(38, 57, 77) 0px 20px 30px -10px;
+    border-top: 3px solid #1dd65f;
+    background-color: #fff;
+    transition: transform 0.5s ease-in-out;
+
+    &:hover {
+        transform: scale(1.1);
+    }
+}
+
+
+/* Dont Change start */
+
+:root {
+    --green: #74ca92;
+    --white: #fff;
+    --grey: #f5f5f5;
+    --black1: #222;
+    --black2: #999;
+}
+
+.admin-dashboard {
+    scrollbar-width: none;
+}
+
+.admin-dashboard-navigation {
+    width: 20em;
+    background: linear-gradient(170deg, rgba(42, 123, 155, 1) 0%, rgba(87, 199, 133, 1) 78%, rgba(237, 221, 83, 1) 100%);
+    /* border-left: 10px solid var(--green); */
+    /* margin-left: 20px; */
+    transition: 0.5s;
+    overflow: scroll;
+    scrollbar-width: none;
+}
+
+.admin-dashboard-navigation.active {
+    width: 4em;
+    overflow-x: hidden;
+}
+
+.admin-dashboard-navigation span {
+    font-size: x-large;
+}
+
+.admin-dashboard-navigation ul li:hover,
+.admin-dashboard-navigation ul li.hovered {
+    background: var(--white);
+    border-bottom-left-radius: 4em;
+    border-top-left-radius: 4em;
+}
+
+.admin-dashboard-navigation ul li:nth-child(2) {
+    margin-bottom: 2em;
+}
+
+.admin-dashboard-navigation ul li a {
+    color: var(--white);
+}
+
+.admin-dashboard-navigation ul li:hover a,
+.admin-dashboard-navigation ul li.hovered a {
+    color: var(--green);
+}
+
+.admin-dashboard-navigation .admin-dashboard-icon {
+    min-width: 2em;
+    height: 2em;
+    line-height: 3em;
+}
+
+.admin-dashboard-navigation .admin-dashboard-title {
+    height: 3em;
+    line-height: 3em;
+    white-space: nowrap;
+}
+
+.admin-dashboard-navigation ul li:hover a::before,
+.admin-dashboard-navigation ul li.hovered a::before {
+    content: '';
+    position: absolute;
+    right: 0;
+    top: -4em;
+    width: 4em;
+    height: 4em;
+    background: transparent;
+    border-radius: 50%;
+    box-shadow: 2.6em 2.2em 0 0.2em var(--white);
+    pointer-events: none;
+}
+
+.admin-dashboard-navigation ul li:hover a::after,
+.admin-dashboard-navigation ul li.hovered a::after {
+    content: '';
+    position: absolute;
+    right: 0;
+    bottom: -4em;
+    width: 4em;
+    height: 4em;
+    background: transparent;
+    border-radius: 50%;
+    box-shadow: 2.6em -2.2em 0 0.2em var(--white);
+    pointer-events: none;
+}
+
+
+.admin-dashboard-main {
+    width: calc(100% - 25em);
+    left: 25em;
+    background: var(--white);
+    transition: 0.5s;
+}
+
+.admin-dashboard-main.active {
+    width: calc(100% -4em);
+    left: 4em;
+}
+
+.admin-dashboard-topbar {
+    height: 4em;
+}
+
+.admin-dashboard-toggle {
+    width: 4em;
+    height: 4em;
+    cursor: pointer;
+}
+
+.admin-dashboard-main.active .dashboard-outlet {
+    position: relative;
+    left: 10em;
+    /* background-color: #222; */
+}
+
+/* Dont Change end */
+
+
+/* Dont change student registration start */
+
+.stureg-outer {
+    width: 80%;
+}
+
+.stureg-inputbox-right input,select{
+    width: 100%;
+}
+
+.stureg-inputbox-right i {
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    width: 100%;
+    height: 2px;
+    background-color: #d0c2b6;
+    border-radius: 5px;
+    overflow: hidden;
+    transition: 0.5s;
+    pointer-events: none;
+    z-index: -1;
+}
+
+.stureg-inputbox-right input:focus,select:focus{
+    border: none;
+    outline: none;
+}
+
+.stureg-inputbox-right input:valid~i, 
+.stureg-inputbox-right input:focus~i,
+.stureg-inputbox-right select:focus~i {
+    height: 100%;
+}
+
+.stureg-inputbox-right.active i {
+  height: 100%;
+}
+
+.stureg-inputbox-right input:-webkit-autofill {
+    /* box-shadow: 0 0 0px 1000px transparent inset !important; */
+    -webkit-box-shadow: 0 0 0px 1000px #d0c2b6 inset !important;
+    -webkit-text-fill-color: #000 !important;
+    border-radius: 20px;
+    -webkit-border-radius: 5px;
+}
+
+/* Dont change student registration end */
