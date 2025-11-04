@@ -1,0 +1,74 @@
+const mongoose =require('mongoose');
+
+const userSchema =new mongoose.Schema({
+    name:{
+        type:String,
+        required:true
+    },
+    fname:{
+        type:String,
+        required:true
+    },
+    mname:{
+        type:String,
+        required:true
+    },
+    dob:{
+        type:String,
+        required:true
+    },
+    department:{
+        type:mongoose.Schema.Types.ObjectId,
+        ref:'department',
+        required:true
+    },
+    aadhar:{
+        type:String,
+        required:true
+    },
+    course:{
+        type:mongoose.Schema.Types.ObjectId,
+        ref:'course',
+        required:true
+    },
+    mobile:{
+        type:String,
+        required:true
+    },
+    email:{ 
+        type:String,
+        required:true
+    },
+    password:{ 
+        type:String,
+        required:true
+    },
+    branch:{
+        type:mongoose.Schema.Types.ObjectId,
+        ref:'branch',
+        required:true
+    },
+    college:{
+        type:mongoose.Schema.Types.ObjectId,
+        ref:'college',
+        required:true
+    },
+    gender:{
+        type:String,
+        required:true
+    },
+    session:{
+        type:mongoose.Schema.Types.ObjectId,
+        ref:'session',
+        required:true
+    },
+    status:{
+        type:String,
+        enum:["active","verify","blocked"],
+        default:"active" 
+    } 
+},{
+    timestamps:true
+})
+
+module.exports=mongoose.model('user',userSchema);
